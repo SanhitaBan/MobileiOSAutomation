@@ -1,0 +1,28 @@
+﻿<Properties StartupConfiguration="{F1C47D96-91B0-4208-94CB-E3144BE8C82C}|Default">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Mobile iOS Automation/BaseClass.cs">
+    <Files>
+      <File FileName="Mobile iOS Automation/BaseClass.cs" Line="48" Column="55" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Mobile iOS Automation" expanded="True">
+            <Node name="Mobile iOS Automation" expanded="True">
+              <Node name="Dependencies" expanded="True">
+                <Node name="FrameworkReferences" expanded="True" />
+                <Node name="PackageDependencies" expanded="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Mobile_220iOS_220Automation PreferredExecutionTarget="MonoDevelop.Default" />
+</Properties>

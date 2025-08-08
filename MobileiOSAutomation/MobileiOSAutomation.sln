@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.002.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Mobile iOS Automation", "Mobile iOS Automation.csproj", "{834EEEB0-8F09-4D1F-B931-4D029325F740}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{834EEEB0-8F09-4D1F-B931-4D029325F740}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{834EEEB0-8F09-4D1F-B931-4D029325F740}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{834EEEB0-8F09-4D1F-B931-4D029325F740}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{834EEEB0-8F09-4D1F-B931-4D029325F740}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F8636B7A-D88C-4233-A7D2-9C7276657808}
+	EndGlobalSection
+EndGlobal

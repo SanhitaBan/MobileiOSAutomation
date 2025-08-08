@@ -2141,11 +2141,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/sanhitaroyc/Projects/Mobile iOS Automation/Mobile iOS Automation/Mobile iOS Automation.csproj",
+      "projectUniqueName": "/Users/sanhitaroyc/Projects/MobileiOSAutomation/MobileiOSAutomation/Mobile iOS Automation.csproj",
       "projectName": "Mobile iOS Automation",
-      "projectPath": "/Users/sanhitaroyc/Projects/Mobile iOS Automation/Mobile iOS Automation/Mobile iOS Automation.csproj",
+      "projectPath": "/Users/sanhitaroyc/Projects/MobileiOSAutomation/MobileiOSAutomation/Mobile iOS Automation.csproj",
       "packagesPath": "/Users/sanhitaroyc/.nuget/packages/",
-      "outputPath": "/Users/sanhitaroyc/Projects/Mobile iOS Automation/Mobile iOS Automation/obj/",
+      "outputPath": "/Users/sanhitaroyc/Projects/MobileiOSAutomation/MobileiOSAutomation/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/sanhitaroyc/.nuget/NuGet/NuGet.Config"

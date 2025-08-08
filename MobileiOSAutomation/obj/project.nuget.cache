@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "8WXI8kzHfmfW09fdDoa0Cm4QUAlI12PaHuPOjl2dOESPAiIfB0LF15juoFoKdvbdoSZid0Yp1PODTndUEj2SbQ==",
+  "dgSpecHash": "sIKUXJ9VY/s=",
   "success": true,
-  "projectFilePath": "/Users/sanhitaroyc/Projects/Mobile iOS Automation/Mobile iOS Automation/Mobile iOS Automation.csproj",
+  "projectFilePath": "/Users/sanhitaroyc/Projects/MobileiOSAutomation/MobileiOSAutomation/Mobile iOS Automation.csproj",
   "expectedPackageFiles": [
     "/Users/sanhitaroyc/.nuget/packages/appium.webdriver/5.1.0/appium.webdriver.5.1.0.nupkg.sha512",
     "/Users/sanhitaroyc/.nuget/packages/dotnetseleniumextras.waithelpers/3.11.0/dotnetseleniumextras.waithelpers.3.11.0.nupkg.sha512",

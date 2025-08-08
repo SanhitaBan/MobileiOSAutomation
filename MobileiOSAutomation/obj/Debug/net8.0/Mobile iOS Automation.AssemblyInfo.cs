@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mobile iOS Automation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b822fb11c17dd0496617c212813abcfb94d54783")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mobile iOS Automation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mobile iOS Automation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
